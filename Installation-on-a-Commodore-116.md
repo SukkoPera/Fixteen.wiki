@@ -6,6 +6,6 @@ Essentially two changes are necessary:
 <img src="https://github.com/user-attachments/assets/6abf007f-59e2-40d7-b9b0-7a6138135e96" />
 
 This shows that quite some vertical space can be saved this way:
-<imgsrc="https://github.com/user-attachments/assets/3eca6c90-56a3-40e6-be50-ae40f56bb4a2" />
+<img src="https://github.com/user-attachments/assets/3eca6c90-56a3-40e6-be50-ae40f56bb4a2" />
 
 (_Thanks to [Forum64](https://www.forum64.de/index.php?thread/52749-heute-so-gebastelt/&postID=2370928#post2370928) user manfred.moser!_)
